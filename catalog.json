@@ -55,6 +55,14 @@
       "slug": "scope-sentinel"
     },
     {
+      "id": "WRK-03",
+      "github": "apo536098-wq",
+      "status": "reserved",
+      "date": "2026-12-12",
+      "course": "BGT207",
+      "slug": "wrk-03"
+    },
+    {
       "id": "WRK-30",
       "github": "RedRiveRR",
       "status": "reserved",
