@@ -39,6 +39,14 @@
       "slug": "passive-recon"
     },
     {
+      "id": "WPT-04",
+      "github": "GvnTech-cmd",
+      "status": "reserved",
+      "date": "2026-12-12",
+      "course": "MYO062",
+      "slug": "pentester-workbench"
+    },
+    {
       "id": "WPT-20",
       "github": "RedRiveRR",
       "status": "reserved",
