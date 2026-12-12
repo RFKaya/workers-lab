@@ -29,5 +29,14 @@
       ]
     }
   ],
-  "reservations": []
+  "reservations": [
+    {
+      "id": "WPT-03",
+      "github": "apo536098-wq",
+      "status": "reserved",
+      "date": "2026-12-12",
+      "course": "MYO062",
+      "slug": "passive-recon"
+    }
+  ]
 }
