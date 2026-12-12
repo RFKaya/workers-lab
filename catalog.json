@@ -37,6 +37,14 @@
       "date": "2026-12-12",
       "course": "MYO062",
       "slug": "passive-recon"
+    },
+    {
+      "id": "WPT-20",
+      "github": "RedRiveRR",
+      "status": "reserved",
+      "date": "2026-12-12",
+      "course": "MYO062",
+      "slug": "scope-sentinel"
     }
   ]
 }
