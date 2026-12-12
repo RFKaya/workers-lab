@@ -45,6 +45,14 @@
       "date": "2026-12-12",
       "course": "MYO062",
       "slug": "scope-sentinel"
+    },
+    {
+      "id": "WRK-30",
+      "github": "RedRiveRR",
+      "status": "reserved",
+      "date": "2026-12-12",
+      "course": "BGT207",
+      "slug": "zt-drift-guard"
     }
   ]
 }
