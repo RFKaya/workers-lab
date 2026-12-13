@@ -87,6 +87,14 @@
       "slug": "wrk-03"
     },
     {
+      "id": "WRK-04",
+      "github": "fatmayelizapaydin",
+      "status": "reserved",
+      "date": "2026-12-12",
+      "course": "BGT207",
+      "slug": "uptime-incident-sentinel"
+    },
+    {
       "id": "WRK-10",
       "github": "ilknurbagci",
       "status": "reserved",
