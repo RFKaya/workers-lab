@@ -31,6 +31,14 @@
   ],
   "reservations": [
     {
+      "id": "WPT-01",
+      "github": "denizpekova",
+      "status": "reserved",
+      "date": "2026-12-12",
+      "course": "MYO062",
+      "slug": "scope-command-center"
+    },
+    {
       "id": "WPT-03",
       "github": "apo536098-wq",
       "status": "reserved",
