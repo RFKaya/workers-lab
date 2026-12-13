@@ -96,6 +96,14 @@
     },
     {
       "id": "WRK-30",
+      "github": "Winslowe",
+      "status": "reserved",
+      "date": "2026-12-13",
+      "course": "BGT207",
+      "slug": "fleet-shield"
+    },
+    {
+      "id": "WRK-30",
       "github": "RedRiveRR",
       "status": "reserved",
       "date": "2026-12-12",
