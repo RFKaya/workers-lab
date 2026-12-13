@@ -87,6 +87,14 @@
       "slug": "sentinel-knowledge-assistant"
     },
     {
+      "id": "WRK-14",
+      "github": "frudotz",
+      "status": "reserved",
+      "date": "2026-12-13",
+      "course": "BGT207",
+      "slug": "lab-session-manager"
+    },
+    {
       "id": "WRK-30",
       "github": "RedRiveRR",
       "status": "reserved",
