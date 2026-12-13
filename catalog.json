@@ -63,6 +63,14 @@
       "slug": "wrk-03"
     },
     {
+      "id": "WRK-13",
+      "github": "denizpekova",
+      "status": "reserved",
+      "date": "2026-12-12",
+      "course": "BGT207",
+      "slug": "sentinel-knowledge-assistant"
+    },
+    {
       "id": "WRK-30",
       "github": "RedRiveRR",
       "status": "reserved",
