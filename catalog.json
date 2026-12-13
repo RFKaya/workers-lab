@@ -55,6 +55,14 @@
       "slug": "pentester-workbench"
     },
     {
+      "id": "WPT-05",
+      "github": "frudotz",
+      "status": "reserved",
+      "date": "2026-12-13",
+      "course": "MYO062",
+      "slug": "pentest-findings-manager"
+    },
+    {
       "id": "WPT-20",
       "github": "RedRiveRR",
       "status": "reserved",
