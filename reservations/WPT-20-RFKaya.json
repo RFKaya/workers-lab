@@ -5,6 +5,6 @@
   "course": "MYO062",
   "slug": "api-spec-auditor",
   "note": "API Spec Auditor — scope-gated passive OpenAPI/GraphQL & OWASP API Top 10 auditor with spec drift diffing. Vision issue: https://github.com/keyvanarasteh/workers-lab/issues/80",
-  "status": "reserved",
+  "status": "in-progress",
   "date": "2026-12-14"
 }
