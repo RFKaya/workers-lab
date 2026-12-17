@@ -110,6 +110,11 @@ flowchart LR
 
 ## Run, Test & Deploy
 
+### Deployment status (2026-12-17)
+
+- [Cloudflare Workers bot](https://t.me/rfkaya_api_spec_workers_bot) is live. The Telegram webhook, `/roe`, empty-scope refusal and the Studio OpenAPI and GraphQL demos were verified.
+- Telegram Serverless account is on the BotFather Serverless beta waitlist (see [upstream issue #47](https://github.com/keyvanarasteh/workers-lab/issues/47)), so the `tgcloud` half uses the official local Telegram runner (`npm run dev:tgcloud -- api-spec-auditor`) per `CONTRIBUTING.md`.
+
 ### Local Verification
 ```bash
 # From repo root:
@@ -123,25 +128,31 @@ cd bots/api-spec-auditor/workers
 cp .dev.vars.example .dev.vars
 # Fill TELEGRAM_BOT_TOKEN, TELEGRAM_WEBHOOK_SECRET, ADMIN_TOKEN in .dev.vars (never commit)
 npx wrangler d1 create api-spec-auditor-db
-npx wrangler kv namespace create CACHE
+npx wrangler kv namespace create api-spec-auditor-cache
 npx wrangler queues create api-spec-auditor-tasks
-npx wrangler d1 migrations apply DB --remote
-npx wrangler secret put TELEGRAM_BOT_TOKEN
-npx wrangler secret put TELEGRAM_WEBHOOK_SECRET
-npx wrangler secret put ADMIN_TOKEN
-npx wrangler deploy
-ADMIN_TOKEN=<token> WORKER_URL=https://<worker>.workers.dev npm run setup
+# Use wrangler.local.jsonc in this directory with the real bindings and vars.
+# First add /bots/api-spec-auditor/workers/wrangler.local.jsonc to .git/info/exclude.
+npx wrangler d1 migrations apply DB --remote --config wrangler.local.jsonc
+npx wrangler deploy --config wrangler.local.jsonc --secrets-file .dev.vars
+
+# From the workers-lab repository root:
+npm run setup -- https://<worker>.workers.dev bots/api-spec-auditor/workers/.dev.vars
 ```
-> Keep `REPLACE_WITH_...` placeholders in committed `wrangler.jsonc` files.
+> Keep the committed config on placeholders. Put the deployed URL, bot username and numeric admin ID in the local config. Keep credentials in the ignored `.dev.vars` file.
 
 ### Telegram Serverless (`bots/api-spec-auditor/tgcloud/`)
 ```bash
+# Cloud deploy (when Serverless access is enabled):
 cd bots/api-spec-auditor/tgcloud
 npx tgcloud login
 npx tgcloud push
 npx tgcloud migrate
 npx tgcloud run tasks/setup '{ adminIds: [YOUR_TELEGRAM_ID], appUrl: "https://app<app_id>.tgcloud.ai/" }'
 npx tgcloud status
+
+# Local runner (while on the Telegram Serverless waitlist):
+# Fill bots/api-spec-auditor/tgcloud/.dev.vars.local with BOT_TOKEN, TEST_USER_ID, LOCAL_ADMIN=0|1
+npm run dev:tgcloud -- api-spec-auditor
 ```
 
 ---

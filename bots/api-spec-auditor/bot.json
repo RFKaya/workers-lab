@@ -32,5 +32,6 @@
     "asa_findings table (owner_id, spec_name, rule_id, owasp, severity, endpoint, status) — cleared by /forget and 30d cleanup",
     "asa_audit_log table (owner_id, actor_id, action, target, outcome, created_at) — cleared by /forget and 30d cleanup",
     "CACHE KV key asa:report:<ownerId>:<specName> (1h TTL, on-demand sanitized Markdown report cache)"
-  ]
+  ],
+  "videoUrl": "https://drive.google.com/file/d/12JFGP-uFcc6CY1hucFfDrNzV_0H9ETZr/view?usp=sharing"
 }
