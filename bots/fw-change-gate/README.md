@@ -82,6 +82,11 @@ flowchart LR
 
 ## Run & Deploy
 
+### Deployment status (2026-12-17)
+
+- [Cloudflare Workers bot](https://t.me/rfkaya_fcg_workers_bot) is live (`https://workers-lab-fw-change-gate.rauf-kaya65.workers.dev/`). The Telegram webhook, `/policy`, `/lint`, fail-closed zone refusal, `/zone_add`, `/propose`, Queue alerts, and the *Firewall Change Gate Console* Mini App were verified.
+- Telegram Serverless account is on the BotFather Serverless beta waitlist (see [upstream issue #47](https://github.com/keyvanarasteh/workers-lab/issues/47)), so the `tgcloud` half uses the official local Telegram runner (`npm run dev:tgcloud -- fw-change-gate`) per `CONTRIBUTING.md`.
+
 ```bash
 # Run all checks (typecheck, unit tests, validate, scan-secrets)
 npm run check
