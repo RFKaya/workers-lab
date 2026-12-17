@@ -30,5 +30,6 @@
     "fcg_approvals / fcgApprovals (admin four-eyes decisions and timestamps) — cleared by /forget",
     "fcg_audit_log / fcgAuditLogs (change-control audit trail) — cleared by /forget & 30d retention",
     "CACHE KV key fcg:report:<id>:<status> (on-demand Markdown rollback report, 1h TTL)"
-  ]
+  ],
+  "videoUrl": "https://drive.google.com/file/d/1c9owhLuvgi6QsDl3ZyNiq9q5_WjUVLEu/view?usp=sharing"
 }

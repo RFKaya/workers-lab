@@ -91,12 +91,16 @@ cd bots/fw-change-gate/workers
 cp .dev.vars.example .dev.vars
 npx wrangler deploy --dry-run
 
-# tgcloud deploy
+# tgcloud deploy (when Serverless access is enabled)
 cd bots/fw-change-gate/tgcloud
 npx tgcloud login
 npx tgcloud push
 npx tgcloud migrate
 npx tgcloud run tasks/setup '{ adminIds: [YOUR_TELEGRAM_ID], appUrl: "https://app<ID>.tgcloud.ai/" }'
+
+# tgcloud local runner (while on the Telegram Serverless waitlist)
+# Fill bots/fw-change-gate/tgcloud/.dev.vars.local with BOT_TOKEN, TEST_USER_ID, LOCAL_ADMIN=0|1
+npm run dev:tgcloud -- fw-change-gate
 ```
 
 ## Limits & Free-Tier Compliance
